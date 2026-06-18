@@ -11,8 +11,7 @@ Baldur's Gate Trilogy and EET<h3>
 
 
 **Author:** K'aeloree  
-**Mod Website:** <a href="http://www.spellholdstudios.net/ie/npciep">Spellhold Studios</a>  
-**Mod Forum:** <a href="http://www.shsforums.net/forum/599-imoen-friendship/">Imoen Friendship</a><br /><br />
+ **Mod Forum:** <a href="http://www.shsforums.net/forum/599-imoen-friendship/">Imoen Friendship</a><br /><br />
 
 
 <div align="center">
@@ -30,7 +29,7 @@ One of the things many find sorely lacking in the Bioware NPCs are the more comp
 This mod adds a series of dialogues with Imoen, the PC's sister, expanding on Imoen's experiences and struggles.
 
 
-Visit the <a href="http://www.spellholdstudios.net/ie/npciep">website</a> or <a href="http://www.shsforums.net/forum/599-imoen-friendship/">forum</a> for all the latest updates.
+Visit the <a href="http://www.shsforums.net/forum/599-imoen-friendship/">forum</a> for all the latest updates.
 
 
 <hr>
@@ -87,7 +86,7 @@ In addition to the methods above for removing individual components, you can com
 ## <a name="faq" id="faq"></a>Frequently Asked Questions
 
 **Q: Is the Imoen Friendship compatible with XYZ mod?**  
-A: It most certainly should be, but we have not tested it with every single mod available. If you do encounter an error, please contact <a href="kae@spellholdstudios.net">K'aeloree</a> or alternatively post on the <a href="http://www.shsforums.net">forums</a>.
+A: It most certainly should be, but we have not tested it with every single mod available. If you do encounter an error, please report it on the <a href="http://www.shsforums.net">forums</a>.
 
 **Q: When will the friendship start?**  
 A: It should begin not too long after Imoen rejoins the party under Spellhold.
