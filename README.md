@@ -1,4 +1,4 @@
-![Latest Release](https://img.shields.io/github/v/release/SpellholdStudios/ImoenFriendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
+![Latest Release](https://img.shields.io/github/v/release/Spellhold-Studios/Imoen-Friendship?include_prereleases&color=darkred)<a name="top" id="top"> </a>
 ![Platform](https://img.shields.io/static/v1?label=platform&message=windows%20%7C%20macos%20%7C%20linux&color=informational)
 ![Language](https://img.shields.io/static/v1?label=language&message=English%20%7C%20French%20%7C%20Polish%20%7C%20Russian%20%7C%20Spanish%20%7C%20Chinese&color=limegreen)
 
@@ -39,7 +39,7 @@ Visit the <a href="http://www.shsforums.net/forum/599-imoen-friendship/">forum</
 
 This mod is designed to work on the following Infinity Engine games: the original Baldur's Gate II (BG2 or just SoA) with the Throne of Bhaal (ToB) expansion, Baldur's Gate II: Enhanced Edition (BG2EE), the conversion projects Baldur's Gate Trilogy (BGT) and Enhanced Edition Trilogy (EET).
 
-The Imoen Friendship mod should be compatible with all WeiDU mods, however, we cannot test every single one. It is only compatible with BGII: ToB. If you do encounter an error, please let us know by posting the message at our forums.
+The Imoen Friendship mod should be compatible with all WeiDU mods, however, we cannot test every single one. If you do encounter an error, please let us know by posting the message at our forums.
 
 >Although it is not required for the Imoen Friendship to function properly, it is always a good idea to install the latest version of the <a href="http://www.gibberlings3.net/bg2fixpack/">BG2 Fixpack</a>.
 <div align="right"><a href="#top">Back to top</a></div>
@@ -127,6 +127,7 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 - ArcaneCoast.ru (thanks to prowler and Ardanis_gen1e): Russian translation.
 - Clan DLAN: Spanish Translation.
 - Merzbau: Chinese translation.
+- yoshimo0417: Simplified Chinese installer and translation corrections.
 - With thanks to: berelinde, cmorgan, -JR-, Choo Choo, Crazee, Lava Del'Vortel, Shadowhawke, Miloch, Picollo.
 - AL|EN: Wrote process which automatically provides Windows, Linux and Mac versions in the same archive file.
 - Thank you to everyone on the Interaction Expansion project team, and everyone who has contributed to the mod!
@@ -146,7 +147,7 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 
 ###### The Imoen Friendship was developed by K'aeloree, based on material from the game Baldur's Gate II and its expansion. All mod content is &copy; K'aeloree.
 ###### Baldur's Gate II: Shadows of Amn and Baldur's Gate II: Throne of Bhaal &copy; TSR, Inc. The BioWare Infinity Engine is &copy; BioWare Corp.
-###### APlease note that any and all redistribution and/or hosting of this mod is expressly unwanted without permission from the author(s).</br>
+###### Please note that any and all redistribution and/or hosting of this mod is expressly unwanted without permission from the author(s).</br>
 <div align="right"><a href="#top">Back to top</a></div>
 
 
@@ -154,6 +155,20 @@ A: Sure, we'd be happy to. If you are interested in translating, just send us a 
 
 
 ## <a name="versions" id="versions"></a>Versions History
+
+##### Version 3.7
+
+- A talk concerning Imoen's soullessness is now skipped if Imoen has regained her soul.
+- Give the Suldanessellar and Hell talks separate two-minute timers. Each talk now starts only in its own area and leaves the regular friendship timer unchanged.
+- Remove a repeated line in the Suldanessellar conversation.
+- Include the missing silent audio file for four conversation openings and correct English dialogue errors.
+- Update the Simplified Chinese installer text and translation with contributions from yoshimo0417.
+
+##### Version 3.6 (September 02, 2020)
+
+- Added compatibility with Imoen 4 Ever.
+- Adjusted dialogue priority to accommodate mods that add player-initiated dialogue for Imoen.
+- Included iconv licence information and updated the installer support link.
 
 ##### Version 3.5 (December 14, 2019)
 
