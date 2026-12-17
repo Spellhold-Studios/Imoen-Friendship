@@ -5,7 +5,7 @@
 BACKUP ~imoenfriendship/backup~
 //AUTHOR ~K'aeloree (kae@spellholdstudios.net)~
 SUPPORT ~http://www.shsforums.net/forum/599-imoen-friendship/~
-VERSION ~v3.6~
+VERSION ~v3.7~
 README ~imoenfriendship/imoenfriendship-readme-%LANGUAGE%.html~ ~imoenfriendship/imoenfriendship-readme-english.html~
 
 // Translations
@@ -27,7 +27,7 @@ ALWAYS
 
 	/* Converts tra files to UTF-8 */
 	// No exception, everything needs to be converted
-	ACTION_DEFINE_ARRAY ImFrienoconvert BEGIN END
+	ACTION_DEFINE_ARRAY ImFrienoconvert BEGIN install END
 
 	// any tra files used in LANGUAGE need to be reloaded after UTF-8 conversion
 	ACTION_DEFINE_ARRAY ImFriereload BEGIN Setup END
@@ -61,7 +61,7 @@ LANGUAGE ~Espanol (traduccion por Clan DLAN)~
          ~imoenfriendship/translations/spanish/setup.tra~     
 LANGUAGE ~Chinese (translation by Merzbau)~
          ~schinese~                                       
-         ~imoenfriendship/translations/schinese/setup.tra~ 
+         ~imoenfriendship/translations/schinese/install.tra~
 
 
 /* =================================== *
@@ -75,6 +75,8 @@ DESIGNATED 0 LABEL ~imoen_friendship~
 /* CamDawg's custom IsValidForPartyDialogue() state. Thanks Cam!
    covers STATE_CONFUSED, STATE_FEEBLEMINDED, STATE_SILENCED, STATE_DEAD, STATE_ACID_DEATH, STATE_FLAME_DEATH, STATE_EXPLODING_DEATH, STATE_STONE_DEATH, STATE_FROZEN_DEATH, STATE_HELPLESS, STATE_STUNNED, STATE_PANIC, STATE_BERSERK, STATE_SLEEPING */
 APPEND ~STATE.IDS~ ~0x80101FEF CD_STATE_NOTVALID~ UNLESS ~CD_STATE_NOTVALID~
+
+COPY ~imoenfriendship/audio/lk#blank.wav~ ~override~
 
 // Compiling dialogue & scripts
 COMPILE ~imoenfriendship/dialogue/imoen2j.d~

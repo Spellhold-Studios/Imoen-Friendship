@@ -1,4 +1,18 @@
 // Dialogues
+// Skip the dungeon talk if Imoen has already regained her soul.
+IF
+    InParty(Myself)
+    OR(2)
+      Global("I#ImoenFriendshipTalks","GLOBAL",5)
+      Global("I#ImoenFriendshipTalks","GLOBAL",6)
+    OR(2)
+      Dead("c6bodhi")
+      Global("DeathOfBodhi","LOCALS",1)
+THEN
+  RESPONSE #100
+    SetGlobal("I#ImoenFriendshipTalks","GLOBAL",7)
+END
+
 IF
     Global("I#ImoenFriendshipActive","GLOBAL",0)
     InParty(Myself)
@@ -54,7 +68,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("I#ImoenFriendshipSuld","GLOBAL",1)
-    RealSetGlobalTimer("I#ImoenFriendshipTalksTimer","GLOBAL",120)
+    RealSetGlobalTimer("I#ImoenFriendshipSuldTimer","GLOBAL",120)
 END
 
 IF
@@ -62,6 +76,9 @@ IF
     See(Player1)
     AreaCheck("AR2800")
     Global("I#ImoenFriendshipSuld","GLOBAL",1)
+    OR(2)
+      Global("I#ImoenFriendshipSuldTimer","GLOBAL",0) // pre-update save
+      RealGlobalTimerExpired("I#ImoenFriendshipSuldTimer","GLOBAL")
 THEN
   RESPONSE #100
     SetGlobal("I#ImoenFriendshipSuld","GLOBAL",2)
@@ -75,6 +92,7 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
+    AreaCheck("AR2800")
     Global("I#ImoenFriendshipSuld","GLOBAL",2)
 THEN
   RESPONSE #100
@@ -93,7 +111,7 @@ IF
 THEN
   RESPONSE #100
     SetGlobal("I#ImoenFriendshipHell","GLOBAL",1)
-    RealSetGlobalTimer("I#ImoenFriendshipTalksTimer","GLOBAL",120)
+    RealSetGlobalTimer("I#ImoenFriendshipHellTimer","GLOBAL",120)
 END
 
 IF
@@ -101,6 +119,9 @@ IF
     See(Player1)
     AreaCheck("AR2900")
     Global("I#ImoenFriendshipHell","GLOBAL",1)
+    OR(2)
+      Global("I#ImoenFriendshipHellTimer","GLOBAL",0) // pre-update save
+      RealGlobalTimerExpired("I#ImoenFriendshipHellTimer","GLOBAL")
 THEN
   RESPONSE #100
     SetGlobal("I#ImoenFriendshipHell","GLOBAL",2)
@@ -114,6 +135,7 @@ IF
     !StateCheck(Player1,CD_STATE_NOTVALID)
     CombatCounter(0)
     !See([ENEMY])
+    AreaCheck("AR2900")
     Global("I#ImoenFriendshipHell","GLOBAL",2)
 THEN
   RESPONSE #100

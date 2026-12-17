@@ -177,7 +177,7 @@ END
 
 // 3.
 IF WEIGHT #-1
-~Global("I#ImoenFriendshipTalks","GLOBAL",6)~ i3.1
+~Global("I#ImoenFriendshipTalks","GLOBAL",6) !Dead("c6bodhi") Global("DeathOfBodhi","LOCALS",0)~ i3.1
   SAY @63 
   = @64
   ++ @65 DO ~SetGlobal("I#ImoenFriendshipTalks","GLOBAL",7)~ + i3.2
@@ -285,7 +285,7 @@ END
 
 // 5.
 IF WEIGHT #-1
-~Global("I#ImoenFriendshipSuld","GLOBAL",2)~ i5.1
+~Global("I#ImoenFriendshipSuld","GLOBAL",2) AreaCheck("AR2800")~ i5.1
   SAY @109
   ++ @110 DO ~SetGlobal("I#ImoenFriendshipSuld","GLOBAL",3)~ + i5.2
   ++ @111 DO ~SetGlobal("I#ImoenFriendshipSuld","GLOBAL",3)~ + i5.3
@@ -333,7 +333,7 @@ IF ~~ i5.8
   SAY @127
   = @128
   = @129
-  IF ~~ + i5.7
+  IF ~~ + i5.11
 END
 
 IF ~~ i5.9
@@ -375,7 +375,7 @@ END
 
 // 6.
 IF WEIGHT #-1
-~Global("I#ImoenFriendshipHell","GLOBAL",2)~ i6.1
+~Global("I#ImoenFriendshipHell","GLOBAL",2) AreaCheck("AR2900")~ i6.1
   SAY @143 
   ++ @144 DO ~SetGlobal("I#ImoenFriendshipHell","GLOBAL",3)~ + i6.2
   ++ @145 DO ~SetGlobal("I#ImoenFriendshipHell","GLOBAL",3)~ + i6.3
